@@ -1,3 +1,4 @@
+
 FamilyLink-BioID License v1.0
 ----------------------------------------
 
@@ -7,31 +8,28 @@ Permission is hereby granted, free of charge, to use, copy, and share this work
 for **humanitarian, medical, and social good purposes only**, subject to the
 following conditions:
 
-1. **Non-Commercial Use**  
-   This project may not be sold, licensed, or otherwise exploited for profit.
-   Commercial deployment or for-profit services require explicit written
-   permission from the authors.
+1. **Non-Commercial Use**  
+   This project may not be sold, licensed, or otherwise exploited for profit.
+   Commercial deployment or for-profit services require explicit written
+   permission from the authors.
 
-2. **Privacy & Human Rights Safeguards**  
-   Any use of this project must:
-   - Protect individual privacy
-   - Avoid centralized storage of raw biometrics
-   - Implement consent-driven data sharing
-   - Include independent oversight and auditing
+2. **Privacy & Human Rights Safeguards**  
+   Any use of this project must:
+   - Protect individual privacy
+   - Avoid centralized storage of raw biometrics
+   - Implement consent-driven data sharing
+   - Include independent oversight and auditing
 
-3. **Prohibited Uses**  
-   - Mass surveillance or population tracking  
-   - Discriminatory or punitive profiling  
-   - Military, policing without judicial oversight, or authoritarian use  
+3. **Prohibited Uses**  
+   - Mass surveillance or population tracking  
+   - Discriminatory or punitive profiling  
+   - Military or authoritarian use  
 
-4. **Attribution**  
-   All public use must acknowledge "FamilyLink-BioID – A Humanitarian Identity Protection Project."
+4. **Attribution**  
+   All public use must acknowledge:  
+   "FamilyLink-BioID – A Humanitarian Identity Protection Project."
 
-5. **Disclaimer**  
-   THIS PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. The authors
-   are not liable for any misuse, damages, or consequences arising from use of
-   this project.
-
-----------------------------------------
-This license ensures FamilyLink-BioID remains a public good, restricted to
-ethical, humanitarian purposes.
+5. **Disclaimer**  
+   THIS PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. The authors
+   are not liable for any misuse, damages, or consequences arising from use of
+   this project.
