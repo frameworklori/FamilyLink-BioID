@@ -1,1 +1,53 @@
+# OS / System files
+.DS_Store
+Thumbs.db
+desktop.ini
 
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+*.ipynb_convert
+
+# Logs and temp
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Build / output
+dist/
+build/
+*.egg-info/
+*.tar.gz
+*.zip
+
+# Images / diagrams auto-generated
+docs/diagrams/*.svg
+docs/diagrams/*.pdf
+docs/diagrams/*.tmp.png
+
+# Sensitive / private data
+data/
+private/
+secrets/
+biometric_samples/
+*.key
+*.pem
+*.crt
+
+# OS cloud sync
+*.icloud
+*.sync
