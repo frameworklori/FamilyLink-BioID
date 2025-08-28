@@ -1,14 +1,48 @@
-🌍 FamilyLink-BioID — A public humanitarian project for identity protection and family reconnection.
+# 🌍 FamilyLink-BioID
 
-This repository proposes an open framework that combines biometric verification with physical ID objects (card/bracelet) to:
-- Protect homeless individuals, elderly with dementia, missing persons, and children from identity theft or misuse.
-- Enable safe reconnection with family members through consent-driven biometric-family linking.
-- Support legal accountability by integrating with child support systems, ensuring parental responsibilities are not evaded.
+**FamilyLink-BioID** is a humanitarian + accountability framework designed to protect vulnerable individuals (homeless, elderly with dementia, missing persons, children, and domestic violence survivors) through **biometric + physical ID binding**, and to ensure **family reconnection and legal responsibility tracking**.
 
-🛡️ Core Principles:
-- Privacy-first: minimal data, encrypted linking, no centralized raw data storage.
-- Consent-based: individual and family must authorize connections.
-- Dual-layer security: physical object + biometric identity.
-- Public good: open design for shelters, hospitals, NGOs, and civic systems.
+## Overview
+This project integrates three domains:
+- 🏥 **Healthcare domain** – clinical/mental health status, vital signs, psychological screening, treatment plans.
+- 🚓 **Public safety domain** – domestic violence alerts, restraining orders, crime flags, police protective measures.
+- 🔒 **Personal safety vault** – portable identity wallet (card/bracelet), biometric templates, family connection index.
 
-Goal: Create a transparent, ethical, and trustworthy infrastructure that protects vulnerable individuals while strengthening family and social responsibility.
+All three domains are connected through a **cross-domain gateway** with:
+- Dual 2FA authentication for all staff access
+- Double firewall and DMZ segregation
+- Minimal exposure & consent-based data sharing
+- Biometric consent ledger for in-person approval when possible
+
+## Key Features
+- **Dual-layer identity**: object (card/bracelet) + biometric verification (fingerprint/face/voice).
+- **Family reconnection**: consent-driven linkage to parents, siblings, children.
+- **Responsibility chain**: integrate with child support and legal systems to prevent evasion.
+- **Domestic violence safety**: connect medical and police domains with protection-order flags.
+- **Privacy-first**: store encrypted templates, not raw biometrics; all access fully audited.
+
+## Use Cases
+- Homeless reintegration & medical care
+- Missing persons and elderly dementia support
+- Domestic violence protection & safe notification
+- Child-parent linkage with child support accountability
+- Disaster response and emergency identification
+
+## Roadmap
+- Phase 1: Whitepaper, architecture blueprint, privacy & consent policies
+- Phase 2: Pilot with one hospital + one shelter + one police precinct
+- Phase 3: Integration with legal/child support enforcement systems
+- Phase 4: Expand to regional HIE and cross-domain data exchange
+
+## Repository Structure
+docs/
+├── whitepaper/
+├── architecture/
+├── governance/
+├── operations/
+└── security/
+## Status
+🚧 Under active design. Technical details are private due to sensitivity.  
+This repo contains conceptual and governance materials only.
+
+---
