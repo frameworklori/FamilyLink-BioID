@@ -58,13 +58,14 @@ All domains are mediated through a **Cross-Domain Gateway (X-Gateway)** with:
 
 ### Roadmap
 - [Development Plan](docs/roadmap/Development_Plan.md)  
-
+ 
 ### Diagrams
 - [System Architecture Diagram](docs/diagrams/System_Architecture.png)  
 - [AI Watchdog Network](docs/diagrams/AI_Watchdog_Network.png)  
 - [DV Safety Flow Diagram](docs/diagrams/DV_Safety_Flow.png)  
-- [Diagram Prompts (AI rendering)](docs/diagrams/Diagram_Prompts.md)  
-
+- [Financial Recovery Flow](docs/diagrams/Financial_Recovery_Flow.png)  
+- [Diagram Prompts (AI rendering)](docs/diagrams/Diagram_Prompts.md)
+- 
 ### Community & Contribution
 - [CONTRIBUTING Guide](CONTRIBUTING.md)  
 - [CODE OF CONDUCT](CODE_OF_CONDUCT.md)  
