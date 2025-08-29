@@ -21,3 +21,8 @@
 ## Governance
 - Oversight board with NGOs, ethics experts, gov reps.
 - Quarterly audits and transparency reports.
+
+### AI-assisted Training Path (New)
+- **AI Personality Assessment** → produces a recommended **Training Path**.
+- **X-Gateway** enforces consent & minimal data sharing with the Training module.
+- Outputs feed into **Financial Recovery** (start repayment only after stable employment).
