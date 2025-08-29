@@ -1,79 +1,35 @@
 # 🎓 Pre-Employment Training Module – FamilyLink-BioID
 
 ## 1. Purpose
-Support vulnerable individuals (homeless, DV survivors, elderly with memory loss, youth without family support) to **re-enter society with dignity** through structured education and training.
-
----
+Enable vulnerable individuals to re-enter society with dignity through structured training.
 
 ## 2. Core Components
-- **Digital Literacy**: basic computer skills, online safety, job search platforms.
-- **Vocational Skills**: retail, food service, construction, care work, logistics.
-- **Soft Skills**: communication, teamwork, time management, conflict resolution.
-- **Financial Awareness**: budgeting, avoiding scams, savings habits.
-- **Psychological Resilience**: confidence building, stress management, trauma-informed support.
-
----
+- **Digital Literacy**: basic computer use, online safety, job search.
+- **Vocational Skills**: retail/food service, logistics, construction, care work.
+- **Soft Skills**: communication, teamwork, time management.
+- **Financial Awareness**: budgeting, scam avoidance, basics of credit.
+- **Psychological Resilience**: confidence building, stress management.
 
 ## 3. Integration with FamilyLink-BioID
-- **Field Workflows**: outreach workers guide eligible individuals to training programs.
-- **Financial Recovery Module**: repayment linked to stable employment after training.
-- **Healthcare Coordination**: mental health support integrated with training readiness.
-
----
+- **Field Workflows** → referral into training.
+- **Financial Recovery** → repayments begin after stable employment.
+- **Healthcare** → mental-health support aligned to training readiness.
 
 ## 4. Delivery
-- Partner NGOs, community colleges, and online learning platforms.
-- Blended model: in-person workshops + mobile/offline digital training.
-- AI Umbrella monitors access fairness and prevents exploitative training offers.
-
----
+NGOs + community colleges; blended (in-person + mobile/offline).
 
 ## 5. Outcomes
-- Employment readiness certification.
-- Increased income stability.
-- Reduced recidivism to homelessness.
-- Improved community reintegration and self-dignity.
+Employment-readiness certificate, increased income stability, lower recidivism.
 
 ---
 
 ## 6. Roadmap Placement
-- **Phase 3**: pilot digital literacy and vocational basics in shelters.
-- **Phase 4**: national scale-up with NGO and community college partnerships.
+Phase 3: pilot in shelters • Phase 4: national scale-up.
 
 ---
 
 ## 7. AI Personality-Oriented Career Analysis
-
-To personalize training and improve long-term outcomes, FamilyLink-BioID integrates **AI-driven personality and aptitude assessment**.
-
-### A. Input Data
-- Simple questionnaires (offline/online)  
-- Language style analysis during interviews  
-- Past experience and learning history (if available)  
-- Cognitive & attention assessments (lightweight, non-invasive)
-
-### B. AI Analysis
-- Personality mapping (introvert/extrovert, structured/flexible)  
-- Work environment preference (independent vs. team-based, quiet vs. dynamic)  
-- Skill affinity (manual, creative, analytical, service-oriented)  
-- Stress resilience & support needs
-
-### C. Output
-- **Career Path Suggestions**:
-  - Service roles (hospitality, care work, retail)  
-  - Technical trades (construction, logistics, maintenance)  
-  - Creative/community (art programs, peer mentoring, NGO support)  
-- **Training Recommendations**:
-  - Prioritize modules based on aptitude (e.g., digital literacy first vs. vocational skills first)  
-  - Suggest blended learning pace (fast-track vs. step-by-step with support)  
-
-### D. Safeguards
-- No automated rejection: AI only suggests, never decides.  
-- Human counselor always reviews AI output with the individual.  
-- All analysis data encrypted, deleted upon request.  
-- Bias audits performed quarterly to ensure fairness across demographics.  
-
----
-
-**Key Benefit:**  
-This ensures that every participant receives **a training path aligned with their personality, resilience, and interests**, improving **job retention and dignity** in reintegration.
+**Inputs**: short questionnaires, interview language cues, prior history (if available), lightweight cognitive checks.  
+**AI Analysis**: personality mapping, environment preference, skill affinity, stress-resilience.  
+**Outputs**: career path suggestions + training plan and pacing.  
+**Safeguards**: AI only suggests (human review required); encrypted data; deletion on request; quarterly bias audits.
