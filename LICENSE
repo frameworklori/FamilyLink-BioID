@@ -1,5 +1,4 @@
-
-FamilyLink-BioID License v1.0
+FamilyLink-BioID License v1.1
 ----------------------------------------
 
 Copyright (c) 2025 FamilyLink-BioID authors
@@ -9,31 +8,40 @@ for **humanitarian, medical, and social good purposes only**, subject to the
 following conditions:
 
 1. **Non-Commercial Use**  
-   This project may not be sold, licensed, or otherwise exploited for profit.
+   This project may not be sold, licensed, or otherwise exploited for profit.  
    Commercial deployment or for-profit services require explicit written
    permission from the authors.
 
 2. **Privacy & Human Rights Safeguards**  
    Any use of this project must:
-   - Protect individual privacy
-   - Avoid centralized storage of raw biometrics
-   - Implement consent-driven data sharing
-   - Include independent oversight and auditing
+   - Protect individual privacy  
+   - Avoid centralized storage of raw biometrics  
+   - Implement consent-driven data sharing  
+   - Include independent oversight and auditing  
 
-3. Prohibited Uses
-   - Commercial exploitation of biometric data
-   - Use in advertising, surveillance, or discriminatory profiling
-   - Use of AI Personality-Oriented Career Analysis outputs for profit-driven recruitment, data resale, or commercial profiling
+3. **Permitted Uses**  
+   - Humanitarian and social reintegration programs  
+   - Academic research (with anonymized data)  
+   - Government or NGO partnerships for identity protection and training  
 
-4. Permitted Uses
-   - Humanitarian and social reintegration programs
-   - Academic research (with anonymized data)
-   - Government or NGO partnerships for identity protection and training
-5. **Attribution**  
+4. **Prohibited Uses**  
+   - Commercial exploitation of biometric data  
+   - Use in advertising, surveillance, or discriminatory profiling  
+   - Use of AI Personality-Oriented Career Analysis outputs for profit-driven recruitment, data resale, or commercial profiling  
+   - Any use of AI to replace human agency in employment or deny opportunities without human review  
+
+5. **Human Sovereignty Clause**  
+   The FamilyLink-BioID framework is built to **empower humans, not replace them**.  
+   - AI modules (including Personality-Oriented Career Analysis) are strictly **assistive** tools.  
+   - Employment placement and final decisions must remain in the hands of humans (social workers, trainers, and the individuals themselves).  
+   - The ultimate goal is to ensure individuals can access **real jobs and dignity**, not to automate them out of opportunities.  
+
+6. **Attribution**  
    All public use must acknowledge:  
-   "FamilyLink-BioID – A Humanitarian Identity Protection Project."
+   *"FamilyLink-BioID – A Humanitarian Identity Protection Project."*
 
-6. **Disclaimer**  
+7. **Disclaimer**  
    THIS PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. The authors
    are not liable for any misuse, damages, or consequences arising from use of
    this project.
+
