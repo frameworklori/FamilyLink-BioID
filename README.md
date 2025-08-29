@@ -1,13 +1,16 @@
 # 🌍 FamilyLink-BioID
 
-**FamilyLink-BioID** is a humanitarian + accountability framework designed to protect vulnerable individuals (homeless, elderly with dementia, missing persons, children, and domestic violence survivors) through **biometric + physical ID binding**, and to ensure **family reconnection, legal responsibility tracking, financial recovery, and AI-protected security**.
+**FamilyLink-BioID** is a humanitarian + accountability framework designed to protect vulnerable individuals (homeless, elderly with dementia, missing persons, children, and domestic violence survivors) through **biometric + physical ID binding**, and to ensure **family reconnection, legal responsibility tracking, financial recovery, and reintegration via pre-employment training**.
 
-## Overview
-This project integrates four main domains:
+---
+
+## 🚀 Overview
+This project integrates five domains:
 - 🔒 **Personal Safety Vault (PSV)** – portable identity wallet, biometric templates, family linkage index.
 - 🏥 **Healthcare domain** – mental/physical health data, treatment plans, FHIR interoperability.
 - 🚓 **Public safety domain** – domestic violence alerts, protection orders, high-risk flags.
 - 💳 **Financial recovery domain** – debt consolidation, income-linked repayment, credit rebuilding.
+- 🎓 **Pre-Employment Training domain** – digital literacy, vocational skills, and **AI personality-oriented career analysis** to enable reintegration.
 
 All domains are mediated through a **Cross-Domain Gateway (X-Gateway)** with:
 - Dual 2FA authentication (human + system)
@@ -15,41 +18,74 @@ All domains are mediated through a **Cross-Domain Gateway (X-Gateway)** with:
 - Consent-driven data sharing
 - Immutable audit trail (LogChain)
 
-## Key Features
-- **Dual-layer identity**: object (card/bracelet) + biometric verification.
-- **Family reconnection**: consent-driven, secure contact with relatives/guardians.
+---
+
+## 🛡️ Key Features
+- **Dual-layer identity**: physical object (card/bracelet) + biometric verification.
+- **Family reconnection**: secure contact with relatives/guardians (consent-driven).
 - **Responsibility chain**: integrate child support/legal obligations.
-- **Domestic violence safety**: safe access to police protection-order data.
-- **Financial recovery**: income-linked repayment with survival cost protection.
+- **Domestic violence safety**: protection-order integration with shelters & police.
+- **Financial recovery**: income-linked repayment with survival-cost guarantees.
+- **Pre-employment training**:
+  - Digital literacy, vocational & soft skills
+  - AI-assisted personality & aptitude assessment
+  - Tailored career-path recommendations
 - **AI Umbrella security**: cross-vendor AI ensemble + watchdog to prevent abuse, including from AI itself.
 - **Privacy-first**: encrypted templates, minimal disclosure, strict consent controls.
 
-## Roadmap
-- Phase 1: Whitepaper + Privacy/Governance documents
-- Phase 2: Pilot (1 hospital + 1 shelter + 1 police precinct)
-- Phase 3: Integration with child-support & finance systems
-- Phase 4: National AI Umbrella rollout with watchdog network
+---
 
-## Repository Structure
+## 📑 Documentation Index
+### Core Concept
+- [Whitepaper](docs/whitepaper/FamilyLink-BioID_Concept.md)  
+- [System Architecture](docs/architecture/System_Architecture.md)  
+- [AI Umbrella Security](docs/architecture/AI-Umbrella_Security.md)  
 
-docs/
+### Governance
+- [Privacy and Consent Policy](docs/governance/Privacy_and_Consent_Policy.md)  
+- [Access and Audit Policy](docs/governance/Access_and_Audit_Policy.md)  
 
-├── whitepaper/
+### Modules & Operations
+- [Financial Recovery Module](docs/modules/Financial-Recovery-Module.md)  
+- [Pre-Employment Training Module](docs/modules/Pre-Employment-Training.md)  
+- [Field Workflows](docs/operations/Field_Workflows.md)  
+- [DV Safety Flow](docs/operations/DV_Safety_Flow.md)  
 
-├── architecture/
+### Security
+- [Biometric Template Handling](docs/security/Biometric_Template_Handling.md)  
+- [Cross-Domain Security Blueprint](docs/security/Cross-Domain_Security_Blueprint.md)  
+- [SECURITY Policy](docs/SECURITY.md)  
 
-├── modules/
+### Roadmap
+- [Development Plan](docs/roadmap/Development_Plan.md)  
 
-├── governance/
+### Diagrams
+- [System Architecture Diagram](docs/diagrams/System_Architecture.png)  
+- [AI Watchdog Network](docs/diagrams/AI_Watchdog_Network.png)  
+- [DV Safety Flow Diagram](docs/diagrams/DV_Safety_Flow.png)  
+- [Diagram Prompts (AI rendering)](docs/diagrams/Diagram_Prompts.md)  
 
-├── operations/
+### Community & Contribution
+- [CONTRIBUTING Guide](CONTRIBUTING.md)  
+- [CODE OF CONDUCT](CODE_OF_CONDUCT.md)  
+- [LICENSE](LICENSE)  
 
-├── security/
+---
 
-├── diagrams/
+## 📅 Roadmap Highlights
+- **Phase 1**: PSV prototype & pilot with one hospital + shelter  
+- **Phase 2**: Cross-domain integration (DV + finance)  
+- **Phase 3**: AI Umbrella rollout & Pre-Employment Training pilots  
+- **Phase 4**: National scale-up with oversight board & AI watchdog federation  
 
-└── roadmap/
+---
 
+## 🤝 Contributing
+We welcome NGOs, developers, researchers, and policymakers.  
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines and [CODE OF CONDUCT](CODE_OF_CONDUCT.md) for ethical standards.  
 
-## Status
-🚧 In design. Sensitive technical details remain private. Public docs describe governance and conceptual frameworks only.
+---
+
+## 📜 License
+This project is released under the **FamilyLink-BioID License v1.0 (Humanitarian, Non-Commercial Use)**.  
+See [LICENSE](LICENSE) for details.
