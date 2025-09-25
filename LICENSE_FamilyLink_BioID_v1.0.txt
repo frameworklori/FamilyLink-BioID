@@ -1,1 +1,18 @@
+FamilyLink-BioID License v1.0 (Humanitarian, Non-Commercial)
+
+Copyright (c) 2025 LORI Framework
+
+Permission is hereby granted for NGOs, public hospitals, shelters, and accredited research institutions to
+use this software and accompanying documentation **for humanitarian and non-commercial purposes only**,
+subject to the following conditions:
+
+1) No Surveillance Repurposing: The work shall not be used for mass surveillance, dragnet law enforcement,
+   or any purpose that endangers domestic violence survivors, children, homeless individuals, or other vulnerable groups.
+2) Data Protection: Deployments must implement privacy-by-design principles, explicit consent, and data minimization.
+3) No Model Training Without Consent: Model providers and integrators shall not train foundation models on
+   any user data derived from this software without the data subject’s explicit, informed consent.
+4) Derivatives: Derivative works must preserve this notice and remain humanitarian, non-commercial.
+5) Liability: Provided “as is” without warranties. Use at your own risk.
+
+For commercial licensing, please contact the LORI Framework.
 
