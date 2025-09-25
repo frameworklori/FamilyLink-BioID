@@ -1,1 +1,48 @@
-
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Personal Safety Vault (PSV)",
+  "type": "object",
+  "required": [
+    "user_id",
+    "consent_flags",
+    "emergency_contacts"
+  ],
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "UUID or stable pseudonymous ID"
+    },
+    "biometric_hash": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "emergency_contacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "phone"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "phone": {
+            "type": "string"
+          },
+          "relation": {
+            "type": "string"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "consent_flags": {
+      "$ref": "./consent_flags.schema.json"
+    },
+    "audit_log_ref": {
+      "type": "string"
+    }
+  }
+}
