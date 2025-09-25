@@ -1,1 +1,24 @@
-
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Consent Flags",
+  "type": "object",
+  "properties": {
+    "healthcare": {
+      "type": "boolean",
+      "default": false
+    },
+    "finance": {
+      "type": "boolean",
+      "default": false
+    },
+    "public_safety": {
+      "type": "boolean",
+      "default": false
+    },
+    "training": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "additionalProperties": false
+}
