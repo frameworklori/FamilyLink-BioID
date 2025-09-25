@@ -21,7 +21,3 @@ XGW --> AIU
 classDef audit stroke:#333,stroke-width:2px,fill:#f9f9f9;
 classDef ai stroke:#333,stroke-dasharray: 3 3,fill:#fff;
 ```
-提供意見
-側邊面板
-翻譯記錄
-已儲存
