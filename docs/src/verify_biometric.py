@@ -1,6 +1,7 @@
 
-# Minimal 1:1 biometric verification (hash-based placeholder for match-on-card)
-# NOTE: In production, templates must never leave the card/reader. This is a conceptual MVP.
+# Minimal 1:1 biometric verification (hash-based placeholder for match-on-card).
+# Public repo safety: this uses synthetic bytes only. In production, biometric
+# templates must never leave the card, secure element, or certified reader.
 import hashlib
 
 def verify_biometric(input_template: bytes, stored_hash: str) -> bool:
@@ -10,6 +11,6 @@ def verify_biometric(input_template: bytes, stored_hash: str) -> bool:
     return hashlib.sha256(input_template).hexdigest() == expected
 
 if __name__ == "__main__":
-    sample = b"fingerprint-sample-template"
+    sample = b"synthetic-biometric-placeholder"
     stored = "sha256:" + hashlib.sha256(sample).hexdigest()
     print("VERIFY:", verify_biometric(sample, stored))

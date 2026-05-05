@@ -1,5 +1,19 @@
 # 🌍 FamilyLink-BioID
 
+## Public Safety Notice
+
+This repository may be made public as a humanitarian research and executable MVP
+repository, but it must contain **synthetic demo data only**.
+
+Do not commit real personal data, real medical records, real criminal records,
+real financial records, raw biometrics, biometric templates, real QR/NFC/ID
+tokens, API keys, private keys, passwords, database dumps, or `.env` files.
+
+See [PUBLIC_DISCLOSURE_NOTICE.md](PUBLIC_DISCLOSURE_NOTICE.md) before changing
+repository visibility to public.
+
+---
+
 **FamilyLink-BioID** is a humanitarian + accountability framework designed to protect vulnerable individuals (homeless, elderly with dementia, missing persons, children, and domestic violence survivors) through **biometric + physical ID binding**, and to ensure **family reconnection, legal responsibility tracking, financial recovery, and reintegration via pre-employment training**.
 
 ---
