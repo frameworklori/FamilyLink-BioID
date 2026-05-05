@@ -1,5 +1,71 @@
 # 🌍 FamilyLink-BioID
 
+Why this project exists
+
+This project was created with a simple hope:
+
+That no one who still has a family should be left wandering in the world without a way back.
+
+Many people living on the streets are not truly without a home.
+They may be disconnected due to illness, memory loss, mental health challenges, financial hardship, or broken support systems.
+
+Treating everyone as if they made the same choice leads to misunderstanding and ineffective help.
+
+FamilyLink-BioID is designed to support a more humane approach:
+- Understand each person’s situation instead of assuming intent
+- Provide appropriate support pathways (medical, social, legal, financial)
+- Allow authorized institutions to evaluate based on their expertise
+- Reconnect individuals with trusted contacts or family when appropriate
+
+This system is not designed for surveillance.
+
+It is built to protect identity, restore connections, and ensure that help is given with purpose and permission.
+
+All data handling follows strict principles:
+- decentralized storage (no central monitoring database)
+- purpose-limited access
+- minimum necessary information
+- full auditability
+
+Because no matter how far someone drifts,
+
+home should always remain the last place they can return to.
+
+------
+
+為什麼會有這個專案
+
+這個專案的出發點很簡單：
+
+希望每一個其實有家的人，不會流浪在外卻找不到回去的路。
+
+這個世界上，有些流浪在外的人，並不是真的沒有家。
+他們可能因為疾病、失智、心理健康問題、經濟困境，或與原本的支持系統斷開連結，而迷失了方向。
+
+如果一視同仁地認為所有人都是自願流浪，
+往往會造成誤解，也讓真正需要幫助的人無法得到適當的支持。
+
+FamilyLink-BioID 的設計理念是：
+
+- 先理解每個人的處境，而不是先假設原因
+- 提供最適合的支援（醫療、社會、法律、金融）
+- 由具備權限的機構依專業進行評估
+- 在適當情況下，協助重新連結家人或可信任聯絡人
+
+這個系統不是用來監控人的。
+
+它的目的是保護身份、修復連結，並在有明確目的與授權的前提下提供幫助。
+
+所有資料處理皆遵循以下原則：
+- 分散式資料儲存（不建立中央監控資料庫）
+- 目的導向存取
+- 最小必要資訊
+- 全程可審計
+
+因為不管走得多遠，
+
+家，應該永遠是最後的避風港。
+
 ## Public Safety Notice
 
 This repository may be made public as a humanitarian research and executable MVP
