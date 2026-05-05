@@ -16,15 +16,15 @@ Last updated: 2025-09-25
 
 Visibility: private
 
-Metadata source: repository metadata provided by Lori / frameworklori during this Codex collaboration. Because the repository is private, Codex could not independently verify the metadata through public GitHub access.
+Metadata source: repository metadata provided by LORI-FRAMEWORK / frameworklori during this Codex collaboration. Because the repository is private, Codex could not independently verify the metadata through public GitHub access.
 
 ## Original Creator
 
-The original concept, project direction, and repository idea for **FamilyLink-BioID** were first proposed and created by **Lori / frameworklori** no later than the repository creation date of **2025-08-28**.
+The original concept, project direction, and repository idea for **FamilyLink-BioID** were first proposed and created by **LORI-FRAMEWORK (beautysungirl@gmail.com)**, also associated with **frameworklori**, no later than the repository creation date of **2025-08-28**.
 
-This statement records that Lori / frameworklori is the first originator in this collaboration to present the idea of a family-linked biometric identity and authorization system under the project name **FamilyLink-BioID**.
+This statement records that **LORI-FRAMEWORK (beautysungirl@gmail.com)** is the first originator in this collaboration to present the idea of a family-linked biometric identity and authorization system under the project name **FamilyLink-BioID**.
 
-This document should not be read as saying the idea began on 2026-05-05. That date is only the date this authorship statement was drafted in this Codex workspace. The repository metadata provided by Lori / frameworklori records the private GitHub repository as created on 2025-08-28.
+This document should not be read as saying the idea began on 2026-05-05. That date is only the date this authorship statement was drafted in this Codex workspace. The repository metadata provided by LORI-FRAMEWORK / frameworklori records the private GitHub repository as created on 2025-08-28.
 
 ## Scope of the Original Idea
 
@@ -41,12 +41,12 @@ The initial idea includes the following creative direction:
 
 Codex / ChatGPT participated only as a collaborative assistant to help clarify, organize, document, evaluate feasibility, and potentially implement the project.
 
-Codex / ChatGPT does not claim authorship or ownership over Lori / frameworklori's original idea, project direction, naming, or creative intent.
+Codex / ChatGPT does not claim authorship or ownership over LORI-FRAMEWORK's original idea, project direction, naming, or creative intent.
 
-Any text, code, architecture, or documentation generated during this collaboration is intended to support Lori / frameworklori's project, subject to Lori / frameworklori's chosen license and repository terms.
+Any text, code, architecture, or documentation generated during this collaboration is intended to support LORI-FRAMEWORK's project, subject to LORI-FRAMEWORK's chosen license and repository terms.
 
 ## Intellectual Property Notice
 
 This document is intended as a timestamped authorship and project-origin record. It is not a substitute for legal registration, patent filing, trademark filing, or formal legal advice.
 
-For stronger protection, Lori / frameworklori may choose to preserve Git commit history, GitHub repository creation records, dated design notes, release artifacts, and, where appropriate, consult an intellectual property professional.
+For stronger protection, LORI-FRAMEWORK may choose to preserve Git commit history, GitHub repository creation records, dated design notes, release artifacts, and, where appropriate, consult an intellectual property professional.

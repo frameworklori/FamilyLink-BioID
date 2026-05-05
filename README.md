@@ -14,6 +14,17 @@ repository visibility to public.
 
 ---
 
+## Idea Originator
+
+The original idea, project direction, and repository concept for
+**FamilyLink-BioID** were proposed and created by **LORI-FRAMEWORK
+(beautysungirl@gmail.com)**, associated with **frameworklori**, no later than
+the repository creation date of **2025-08-28**.
+
+See [CREATOR_STATEMENT.md](CREATOR_STATEMENT.md).
+
+---
+
 **FamilyLink-BioID** is a humanitarian + accountability framework designed to protect vulnerable individuals (homeless, elderly with dementia, missing persons, children, and domestic violence survivors) through **biometric + physical ID binding**, and to ensure **family reconnection, legal responsibility tracking, financial recovery, and reintegration via pre-employment training**.
 
 ---
