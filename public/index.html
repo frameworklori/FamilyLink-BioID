@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FamilyLink-BioID</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="toolbar">
+        <div>
+          <h1>FamilyLink-BioID</h1>
+          <p>Humanitarian family authorization without server-side biometric storage.</p>
+        </div>
+        <button id="refreshButton" type="button">Refresh</button>
+      </section>
+
+      <section class="grid">
+        <article>
+          <h2>Safety Boundary</h2>
+          <dl id="safety"></dl>
+        </article>
+        <article>
+          <h2>Family Circle</h2>
+          <div id="families"></div>
+        </article>
+        <article>
+          <h2>Members</h2>
+          <div id="members"></div>
+        </article>
+        <article>
+          <h2>Consent Events</h2>
+          <div id="consents"></div>
+        </article>
+      </section>
+
+      <section class="verify-panel">
+        <h2>Verify Physical ID</h2>
+        <form id="verifyForm">
+          <label>
+            Physical object serial
+            <input name="physicalObjectSerial" value="DEMO-CHILD-BRACELET-001" autocomplete="off">
+          </label>
+          <label>
+            Consent event
+            <select name="consentEventId" id="consentSelect"></select>
+          </label>
+          <button type="submit">Verify</button>
+        </form>
+        <pre id="verifyResult"></pre>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
+

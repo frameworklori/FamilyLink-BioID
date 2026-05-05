@@ -1,0 +1,16 @@
+{
+  "name": "familylink-bioid",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Privacy-preserving humanitarian family-linked BioID authorization MVP.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node tests/domain.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}
+

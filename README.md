@@ -20,6 +20,53 @@ All domains are mediated through a **Cross-Domain Gateway (X-Gateway)** with:
 
 ---
 
+## Executable MVP
+
+This repository now includes a zero-dependency Node.js MVP that demonstrates the field discovery workflow:
+
+1. A vulnerable person is found.
+2. A responder scans a QR / NFC / bracelet / card identity token.
+3. The system resolves a limited subject reference through `POST /api/identity/resolve`.
+4. A hospital, police department, city office, or financial institution submits a purpose-bound request through `POST /api/access/evaluate`.
+5. `accessPolicy` decides `allow` or `deny` based on requester role, purpose, scope, and legal or consent basis.
+6. The system returns the minimum necessary result rule.
+7. The query is recorded in `GET /api/audit`.
+
+Run locally:
+
+```bash
+npm start
+```
+
+Then open:
+
+```text
+http://localhost:8792
+```
+
+Run tests:
+
+```bash
+npm test
+```
+
+New executable files:
+
+- `src/server.mjs`
+- `src/domain.mjs`
+- `src/accessPolicy.mjs`
+- `public/index.html`
+- `tests/domain.test.mjs`
+
+New execution docs:
+
+- [Discovery Workflow](docs/DISCOVERY_WORKFLOW.md)
+- [Federated Access Model](docs/FEDERATED_ACCESS_MODEL.md)
+- [Data Access Matrix](docs/DATA_ACCESS_MATRIX.md)
+- [Safety Policy](docs/SAFETY_POLICY.md)
+
+---
+
 ## 🛡️ Key Features
 - **Dual-layer identity**: physical object (card/bracelet) + biometric verification.
 - **Family reconnection**: secure contact with relatives/guardians (consent-driven).
