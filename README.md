@@ -90,3 +90,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines and [CODE OF CONDUCT](CODE
 ## 📜 License
 This project is released under the **FamilyLink-BioID License v1.0 (Humanitarian, Non-Commercial Use)**.  
 See [LICENSE](LICENSE) for details.
+
+This system is designed for identity protection and humanitarian assistance,
+not for surveillance or unrestricted personal data access.
+
+All queries are purpose-limited, permission-gated, and audit-logged,
+and only minimal necessary results are returned.
